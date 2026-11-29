@@ -1084,7 +1084,7 @@
     "category": "Analog",
     "specs": {
       "movement": {
-        "caliber": null,
+        "caliber": "Casio modül 5766",
         "type": "automatic",
         "battery": null,
         "batteryLife": null,
@@ -2005,7 +2005,7 @@
     "category": "Analog",
     "specs": {
       "movement": {
-        "caliber": null,
+        "caliber": "Casio modül 5728",
         "type": "solar",
         "battery": null,
         "batteryLife": "Şarjsız ~5 ay, güç tasarrufunda ~19 ay",
