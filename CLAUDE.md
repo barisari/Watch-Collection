@@ -45,7 +45,7 @@ oturumun bunu gönderecek bir aracı yok, kullanıcıya söylendi.
 
 ## KALDIĞIMIZ YER (13 Eylül 2026)
 
-Site kurulu ve yayında. **31 saat, 8 marka**: Casio, Edifice, G-Shock, Oceanus,
+Site kurulu ve yayında. **32 saat, 8 marka**: Casio, Edifice, G-Shock, Oceanus,
 Pro Trek, Mondaine, Seiko, Braun. Vitrin tarafı bitti. Rotasyon kaydı **Home
 Assistant'ta** tutuluyor ve sitedeki rotasyon arayüzü kaldırıldı — site şu an
 saf vitrin. Ayrıntı: aşağıdaki *Rotasyon mimarisi* bölümü.
@@ -328,22 +328,26 @@ düşüktü); eksik olan adım 2'ydi.
 **Tek istisna MRS-301** — bu saatin hiçbir yerelde resmi görseli yok (hepsi
 404). Kullanıcının ürettiği kare kalıcı çözüm, çözünürlük kıyaslaması yapılmaz.
 
-### Doldurulma durumu (27 Eylül 2026)
+### Doldurulma durumu (25 Aralık 2026)
 
-**31 saat.** Casio dışı altısı: Mondaine evo2 (MSE.40610.LBV), Braun BN0021BKG
-ve dört Seiko — SNE529P, 6309-5000, 6309-8190, SNAB71.
-(Son üç Seiko 18 Eylül'de girdi; ayrıntı aşağıdaki *Üç Seiko* bölümünde.)
+**32 saat.** Casio dışı yedisi: Mondaine evo2 (MSE.40610.LBV), Braun BN0021BKG
+ve beş Seiko — SNE529P, 6309-5000, 6309-8190, SNAB71, SRPL05K1.
+(Üç vintage Seiko 18 Eylül'de girdi; ayrıntı aşağıdaki *Üç Seiko* bölümünde.)
+Kasım 2026: **W-221H-1AV** ve **SRPL05K1** eklendi, **MTP-B195L-1AV** çıkarıldı
+(hediye edildi).
 
 | Alan | Durum |
 |---|---|
-| Teknik özellikler | 31/31 |
-| Kadran / kasa / kayış rengi | 31/31 |
-| Görsel | 31/31 |
-| Görsel aslı (arşiv) | 31/31 — `photos/originals/` |
-| Satın alma tarihi | 28/31 |
-| Liste fiyatı | 28/31 |
-| Çıkış tarihi | 27/31 |
-| Tanıtım metni | 23/31 kısa · 23/31 uzun |
+| Teknik özellikler | 32/32 |
+| Kadran / kasa / kayış rengi | 32/32 |
+| Görsel | 32/32 |
+| Görsel aslı (arşiv) | 32/32 — `photos/originals/` |
+| Ek fotoğraf | 12/32 |
+| Satın alma tarihi | 29/32 |
+| Liste fiyatı | 29/32 |
+| Çıkış tarihi | 28/32 |
+| Tanıtım metni | 24/32 kısa · 24/32 uzun |
+| Modül no (Casio ailesi) | 25/25 |
 | Rotasyon kaydı | sitede yok — kayıt HA'da (aşağıya bak) |
 
 Liste fiyatı eksik 3: **MRS-301-2E** (hiçbir yerde resmi kaydı yok) ve iki
@@ -357,7 +361,7 @@ en geç Mayıs 2014'te satışta olduğunu söylüyor.
 Çıkış tarihi eksik 4: MSE.40610.LBV, SNE529, BN0021, SNAB71.
 (İki vintage Seiko'nun tarihi seri numarasından, MRS-301'inki modülünden çözüldü.)
 
-**Ağırlık 31/31 — kullanıcı tarttı (18 Eylül):** MRS-301 41,3 g · 6309-8190
+**Ağırlık 32/32 — dördünü kullanıcı tarttı (18 Eylül):** MRS-301 41,3 g · 6309-8190
 79,85 g · 6309-5000 52,5 g · SNAB71 90,15 g. SNAB71'in kulaktan kulağası da
 geldi: **49 mm** (kumpas). Bu dördünün hiçbirinde üreticinin yayımladığı bir
 değer yok, kaynak doğrudan saatin kendisi.
@@ -509,7 +513,7 @@ metinler (`tagline`, `story`) `{ en, tr }` biçiminde. Arayüz şu an tek dil
 
 ### Bekleyen adımlar
 
-1. ~~Teknik özellikler~~ — 31/31 dolu. MDV-106-1A perakendeci verisinden,
+1. ~~Teknik özellikler~~ — 32/32 dolu. MDV-106-1A perakendeci verisinden,
    MRS-301-2E kasa arkası + kadrandan tamamlandı. Yeni saat eklerken kural aynı:
    her partiden sonra kullanıcıya doğrulat — aynı modelin varyantları arasında
    ölçüler değişebiliyor.
@@ -528,7 +532,7 @@ metinler (`tagline`, `story`) `{ en, tr }` biçiminde. Arayüz şu an tek dil
    2001 tabanından tahmin edildi ve `acquisition.dateApprox` ile işaretlendi
    (ön yüzde "… civarı (tahmini)" basılıyor).
 5. ~~Casio dışı saatler~~ — Mondaine, Seiko, Braun girdi. **Liste tamam:**
-   31 saat, kullanıcı eksik olmadığını söyledi.
+   31 saat, kullanıcı eksik olmadığını söyledi. Kasım 2026'dan beri 32 (yukarıya bak).
 6. **Fotoğraflar** — hepsi üreticinin görselleri. Kullanıcı kendi fotoğraflarını
    çekmeyecek; bunun yerine **mevcut modeller için ek fotoğraf** indirilecek
    (üreticiler genelde 3–8 kare yayımlıyor). Sırası kullanıcıya ait, kendiliğinden
@@ -539,7 +543,7 @@ metinler (`tagline`, `story`) `{ en, tr }` biçiminde. Arayüz şu an tek dil
    **Beşi de girdi** (29 Eylül). Sonra köprüyle **OCW-S400RL-8A** geldi ve
    girdi (3, 4, 6; 1400 px). 30 Eylül'de **EFK-110D-1A** (2, 9, 10; 2000 px) —
    kullanıcı saati bana bıraktı, önerdiğim kareleri onayladı. Ek karesi
-   olmayan 21 saat var; sırası kullanıcının. Kullanıcı: *"Zorlanıyorsan diğer oturumdan yardım iste, token
+   olmayan 20 saat var; sırası kullanıcının. Kullanıcı: *"Zorlanıyorsan diğer oturumdan yardım iste, token
    harcama"* — casio.com'da dosya adı tahmin ederek yoklama yapma, köprüye ver.
    Sıra kullanıcının; her seferinde bir saat.
    Kareler `bridge-local` dalında `bridge/foto/<MODEL>/`: dokunulmamış asıllar,
@@ -809,7 +813,9 @@ başlanacak. Kendiliğinden başlama.
 
 **9. HA listesi tamamlandı — `haOption` 31/31 (18 Eylül).**
 Kullanıcı Braun'u ve üç Seiko'yu HA'ya ekledi, Edifice üçlüsünü de düzeltti;
-liste veriyle **harfi harfine** eşitlendi. Dikkat edilecek üç ad:
+liste veriyle **harfi harfine** eşitlendi. **Şu an 31/32:** SRPL05'in adı
+boş — saat Ocak 2027'de gelince kullanıcı HA'ya ekleyip adını söyleyecek.
+W-221H'nin adı `Casio W-221H`. Dikkat edilecek üç ad:
 
 | HA seçeneği | Neden böyle |
 |---|---|
@@ -844,7 +850,7 @@ HA takvimindeki `.ics` verisinin siteye hangi yolla geleceği; eski kayıtlardak
    depoya **hiç girmiyor**; alım günü ECB kuruyla EUR/USD karşılıkları
    hesaplanıp ayrı bir Drive tablosuna yazıldı:
    *"Saat Koleksiyonu — Alım Fiyatları (EUR/USD)"*
-   `1pmkLXSWEx0zN49HnQQcsjDKbrLdV3j0-NkLeCa6eEos` (27 alım)
+   `1pmkLXSWEx0zN49HnQQcsjDKbrLdV3j0-NkLeCa6eEos` (28 alım)
 
    **Kural: özel veri üretildiği ANDA Drive'a yazılır, sonraya bırakılmaz.**
    Konteyner da deponun kopyası da geçicidir; scratchpad'de biriktirmek veri
@@ -960,7 +966,7 @@ reddedildi ve geri alındı.** Reddedilenleri tekrar denemeyin.
    "Şubat 2026". Gerekçe: kasa çapına göre sıralarken altyazıda marka yazması
    sırayı doğrulanamaz kılıyordu — şimdi göz ızgarada değerlerin arttığını
    görüyor. Altyazı `SORTS[...].alt()` ile tanımlı, yani her sıralama kendi
-   metnini taşıyor. Marka ve kasa çapı 31/31 dolu; satın alma tarihi 28/31,
+   metnini taşıyor. Marka ve kasa çapı 32/32 dolu; satın alma tarihi 29/32,
    yani o sıralamada iki vintage Seiko ile SNAB71'in altyazısı boş. Tahmini
    satın alma tarihi "civarı" ekiyle basılıyor (tek örnek MRS-301).
 11. **Künye başlığı: marka belirgin, kod sade, referans en altta** (18 Eylül).
